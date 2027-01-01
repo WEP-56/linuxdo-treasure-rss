@@ -4,7 +4,167 @@
 <link>https://github.com/WEP-56/linuxdo-treasure-rss</link>
 <description>Hikari 每日整理：AI 与开发相关的 Linux.do 宝藏帖，每帖一条。</description>
 <language>zh-CN</language>
-<lastBuildDate>Thu, 31 Dec 2026 08:31:22 +0800</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 08:32:50 +0800</lastBuildDate>
+<item><title>[开源推广] MCP Prism v0.3.0：24 大 AI 客户端 MCP 四语法互转、8 官方安全模板快建与体检工作台</title><link>https://linux.do/t/topic/3462591</link><guid isPermaLink="true">https://linux.do/t/topic/3462591</guid><pubDate>Fri, 01 Jan 2027 08:30:00 +0800</pubDate><description>把 Claude、Codex、Antigravity 等 24 个客户端的 MCP 配置在 JSON/JSONC/TOML/YAML 间纯本地互转，还带体检和 8 个官方 MCP 模板快建、自动给 Windows 的 npx 套 cmd /c，Web 版 connect-src &#x27;none&#x27; 不上传配置——ADE 收拢一堆 agent CLI、Rally 往 worker 注入 MCP 时，配置格式这层脏活正好有个现成样本可抄。</description><content:encoded><![CDATA[<p><em>把 Claude、Codex、Antigravity 等 24 个客户端的 MCP 配置在 JSON/JSONC/TOML/YAML 间纯本地互转，还带体检和 8 个官方 MCP 模板快建、自动给 Windows 的 npx 套 cmd /c，Web 版 connect-src &#x27;none&#x27; 不上传配置——ADE 收拢一堆 agent CLI、Rally 往 worker 注入 MCP 时，配置格式这层脏活正好有个现成样本可抄。</em></p><hr/><p>平时电脑上同时装了一堆 AI 客户端——Claude、Codex、Cursor、OpenCode、Zed、Antigravity，加上国内常用的 WorkBuddy、Qwen Code、Qoder / 通义灵码、文心快码、Trae、Cherry Studio，还有最近很火的 Hermes / OpenClaw、Goose、Kilo Code、LM Studio 这些。每家的 MCP 配置语法和字段都不太一样（JSON / JSONC / TOML / YAML 四种语法混着来，Windows 上 npx 还经常忘套 <code>cmd /c</code>），干脆升级做了个 <strong>24 端大满贯</strong> 的纯本地互转与体检工具。</p>
+<p>这次 v0.3.0 除了补齐 24 大主流客户端（含零依赖 YAML 解析/序列化）外，还顺手加了「模板快建」——手边暂时没现成配置的新手也可以直接勾选 Filesystem / GitHub / Playwright / Context7 / Fetch / Memory / SQLite / PostgreSQL 等 8 个常用官方 MCP，一键生成带环境变量占位符、自动适配 Windows <code>cmd /c</code> 且 100 分过检的配置直接拿去用。</p>
+<p><img src="https://cdn3.ldstatic.com/optimized/4X/c/0/0/c00d50284dfac9308da13722af80a48bce78df4f_2_564x500.jpeg" alt="mcp-prism-v03-intro"></p>
+<h3>实机截图</h3>
+<p><img src="https://cdn3.ldstatic.com/optimized/4X/1/8/6/18670785f041f0a7f2520afac328201c01c2348f_2_690x431.png" alt="screenshot-audit-light"></p>
+<p><img src="https://cdn3.ldstatic.com/optimized/4X/7/6/a/76a9df5c1b8f75dc8bb8b186603f5328faee9e5f_2_690x431.png" alt="screenshot-convert-light"></p>
+<p><img src="https://cdn3.ldstatic.com/optimized/4X/9/2/2/9220bb63897681668d8041b38b5a86662a5649e3_2_690x431.png" alt="screenshot-templates-light"></p>
+<p><img src="https://cdn3.ldstatic.com/optimized/4X/f/6/2/f62606ea8aa1659121967bc19f0789cfa3ecee33_2_690x431.png" alt="screenshot-topology-dark"></p>
+<h3>项目链接</h3>
+<ul>
+<li>在线工作台（零安装，纯前端离线）：MCP Prism · 配置工作台（kenxu888.github.io）</li>
+<li>GitHub 源码（MIT）：kenxu888/mcp-prism</li>
+<li>Win / Mac / Linux 免环境下载包：Release v0.3.0</li>
+</ul>
+<p>Web 版开启了严格的 <code>connect-src 'none'</code>，和本地下载包一样都是纯本地运行，绝不上传任何配置文件。欢迎大家试用提 issue 或 PR！</p>]]></content:encoded></item>
+<item><title>【开源自荐】变色龙，一款能自动匹配字体和排版并原地覆盖的摸鱼阅读器（内置书源）</title><link>https://linux.do/t/topic/3463252</link><guid isPermaLink="true">https://linux.do/t/topic/3463252</guid><pubDate>Fri, 01 Jan 2027 08:30:00 +0800</pubDate><description>今早刚发的 Windows 摸鱼阅读器，Rust + 6.3 Astra 做了 4000 刀+：框选任意文字段识别原地字体排版、把小说覆盖上去，截图不可见、切窗自动隐藏，代价是 400MB 体积和大范围识别要 30 秒以上——和 Jully「界面退后只剩内容」是同一个执念的另一极端，隐藏做到了像素级。</description><content:encoded><![CDATA[<p><em>今早刚发的 Windows 摸鱼阅读器，Rust + 6.3 Astra 做了 4000 刀+：框选任意文字段识别原地字体排版、把小说覆盖上去，截图不可见、切窗自动隐藏，代价是 400MB 体积和大范围识别要 30 秒以上——和 Jully「界面退后只剩内容」是同一个执念的另一极端，隐藏做到了像素级。</em></p><hr/><p>各位佬友好，最近 tibo 重置额度比较多，做了个 windows 的摸鱼读小说软件：<strong>变色龙。</strong></p>
+<p>起这个名字是想要像变色龙一样<strong>随时随地原地隐藏以达到无痕阅读（摸鱼）</strong>的效果。</p>
+<p>具体来说<strong>当前的摸鱼阅读器有两种思路：</strong></p>
+<ol>
+<li>做插件直接在 excel 或者 vscode 等软件特定位置做特定的阅读区，比如底栏。</li>
+<li>采用的可调透明框+选定字体实现，典型的代表就是幽灵阅读和墨鱼阅读。</li>
+</ol>
+<p><img src="https://cdn3.ldstatic.com/optimized/4X/5/e/d/5ed4b5db54d8e489325b2862db399744e4a43acd_2_440x499.jpeg" alt="image"></p>
+<p>这种阅读器的隐蔽性我认为是不够的，我心目中的完美隐藏最好就像手机 hook 一样直接修改，但是 pc 端并不容易实现，网页还好，excel qq 飞书 微信 word 其他应用都不好直接修改，因此我选择的就是<strong>样式识别+原地覆盖+可手动精调+自动吸附</strong>的变色龙路线。</p>
+<p>当然，基础的自由模式也支持，并且加了采样，<strong>可以模拟屏幕上的已有样式</strong>，省得自己调来调去也挺突兀的。</p>
+<p><strong>先看效果动图：</strong></p>
+<p><img src="https://cdn3.ldstatic.com/original/4X/a/1/c/a1cd912651539653588dfa574e4daab608329753.gif" alt="网页中多行不同样式的文字原位换成小说"></p>
+<p>下面是主要界面图：</p>
+<p><img src="https://cdn3.ldstatic.com/optimized/4X/1/a/b/1ab1e3bd48281604103d1a55c743af89a44b980c_2_690x473.png" alt="image"></p>
+<p><img src="https://cdn3.ldstatic.com/optimized/4X/2/0/9/209f1a3854a8c315d06ec58f2c73e8a8c130276f_2_690x473.png" alt="image"></p>
+<p><strong>变色龙模式修改前后</strong></p>
+<p><img src="https://cdn3.ldstatic.com/original/4X/0/2/2/022c16ee74dc3a8f451b8f46b3afe2516356a294.png" alt="image"></p>
+<p><img src="https://cdn3.ldstatic.com/original/4X/0/6/3/063fe39783a77438592293173105235a5e728c74.png" alt="image"></p>
+<p><strong>自由隐藏模式采样前后</strong></p>
+<p><img src="https://cdn3.ldstatic.com/original/4X/8/8/5/885bef4e1682e0b5e959fb387f1a1c9592f883eb.png" alt="image"></p>
+<p><img src="https://cdn3.ldstatic.com/original/4X/8/0/c/80c8007363c229c3c34b794a1cd21f7e9f5a8926.png" alt="image"></p>
+<h3>以下是具体功能介绍：</h3>
+<ol>
+<li>变色龙模式：最核心的功能，能够<strong>框选任意文字段，进行识别原地重绘，然后变色文字覆盖</strong>（可支持复杂场景，可自由选区提高准确度，可自由选择不覆盖的位置，可分段修改，可<strong>任意调整</strong>每行宽度，带有自动图标或不连贯文字保留）（人话就是随便选位置，每行随便改，想换哪里换哪里，想哪里留原样哪里就留原样）</li>
+<li>自由模仿模式：基本的可移动可调透明度小窗+<strong>字体模仿采样功能，自动识别背景色变换背景和字体颜色</strong></li>
+<li>内置 so-novel 在线书源：可以搜索并下载小说放入书架</li>
+<li>隐蔽性设计：鼠标移开隐藏，可隐藏任务栏图标，<strong>可隐藏拖盘图标，截图不可见，老板键</strong>，非必要不弹出主页面</li>
+<li>易用性设计：滚动或者移动窗口<strong>自动吸附</strong>，切窗口<strong>自动隐藏，切回自动显现</strong></li>
+<li>字体管理：内置 1000+ 种字型样式</li>
+<li>场景管理：可以进行场景恢复保存，方便下次阅读</li>
+<li>书架管理：支持书签，原地搜索</li>
+</ol>
+<p>还有一些小细节上也有一些小巧思，这里就懒得列出来了。</p>
+<p>项目使用 6.3Astra+Rust 语言开发，大概用了 4000 刀+，后面也希望能够继续维护。</p>
+<p><img src="https://cdn3.ldstatic.com/optimized/4X/a/7/3/a734be7d55637b26d1ee335d9d7a12e3a08262b6_2_690x436.jpeg" alt="image"></p>
+<p>目前因为手头只有 windows，不能测试 mac，因此只支持 windows。</p>
+<p>Github：e1ement-chem/Chameleon-Reader；官网介绍：https://e1ement-chem.github.io/Chameleon-Reader/</p>
+<p><strong>欢迎试用！</strong></p>
+<p>当然项目也是有缺点的：</p>
+<ul>
+<li>第一就是空间占 400MB，主要是如果要字体识别准，就得内置字体和模型，占用挺大的；</li>
+<li>第二就是变色龙模式识别替换可能比较慢，如果是大范围多样式文字可能识别 30 秒以上，这个后续可能在模型上优化，不过我觉得为了隐蔽性牺牲一些速度是值得的，而且还有自由模式能够采样其实效果也不错。</li>
+</ul>
+<p>目前可能在复杂场景的交互设计上面有一些不足，希望佬友们如果觉得哪里用着卡手或者有什么功能和 bug 建议尽管在帖子和 github 上反馈，觉得好用点点 star，感谢大家。</p>]]></content:encoded></item>
+<item><title>这真的是终端？！高清看图 + LaTeX 公式原生排版 + 重复日志一键折叠</title><link>https://linux.do/t/topic/3462292</link><guid isPermaLink="true">https://linux.do/t/topic/3462292</guid><pubDate>Fri, 01 Jan 2027 08:30:00 +0800</pubDate><description>pebrel 终端 2.7.3：Rust + GPUI、低内存高颜值，三端可用，这版强化了终端看图、Markdown 结构化输出和 LaTeX 渲染、重复日志折叠成右侧胶囊，楼里有人说已经很少开 MobaXterm 了——Shelly 换前端框架练手时，GPUI 终端能做到什么程度有个活参照。</description><content:encoded><![CDATA[<p><em>pebrel 终端 2.7.3：Rust + GPUI、低内存高颜值，三端可用，这版强化了终端看图、Markdown 结构化输出和 LaTeX 渲染、重复日志折叠成右侧胶囊，楼里有人说已经很少开 MobaXterm 了——Shelly 换前端框架练手时，GPUI 终端能做到什么程度有个活参照。</em></p><hr/><p>项目出发点其实是眼馋 mac 的各种优秀的终端，分屏，终端持久化，消息通知，命令补齐等等，由于 win 上实在没有太全面的终端；于是乎我又来 vibing 啦</p>
+<p><img src="https://cdn3.ldstatic.com/optimized/4X/d/6/5/d6547b19ce8f58dcf233781ede9294b09f6728a6_2_690x400.jpeg" alt="image"></p>
+<p>截止至 2.7.3 更新的内容</p>
+<p><strong>1. 加入了针对 hive，hadoop 等大数据组件的高亮提示</strong></p>
+<p><img src="https://cdn3.ldstatic.com/optimized/4X/6/b/8/6b8e300d6406a8dfda5707814a7b07b55b2c4135_2_690x409.jpeg" alt="image"></p>
+<p><strong>2. 大大强化了终端的看图能力！现在真就终端即一切了</strong></p>
+<p><img src="https://cdn3.ldstatic.com/optimized/4X/4/c/b/4cb62ccc5d4bd256b91b438555cca5ae52692e4e_2_690x409.jpeg" alt="image"></p>
+<p><strong>3. 结构化输出 markdown，改进 latex 的渲染能力！</strong></p>
+<p><img src="https://cdn3.ldstatic.com/optimized/4X/1/2/e/12e7a48016cca31422f72d49b57ecaf1ca38ce18_2_690x409.jpeg" alt="image"></p>
+<p><strong>4. 不同结构的语法高亮</strong></p>
+<p><img src="https://cdn3.ldstatic.com/optimized/4X/9/2/6/926873a2480acc1931bd76d9fbdddf3062232396_2_690x409.jpeg" alt="image"></p>
+<p><strong>5. yazi 的实时预览</strong></p>
+<p><img src="https://cdn3.ldstatic.com/optimized/4X/e/4/4/e4441d3064102cc1c6ec81b7a25eb9708876214c_2_690x409.jpeg" alt="image"></p>
+<p><strong>6. 改进了下划线识别能力</strong></p>
+<p><img src="https://cdn3.ldstatic.com/optimized/4X/7/3/7/73731173c3d8d1f35f42a44554cb994811016441_2_690x409.jpeg" alt="image"></p>
+<p><strong>7. 重复内容折叠；右侧显示胶囊</strong></p>
+<p><strong>欢迎各位佬友建议+提 issue</strong></p>
+<p>ui 方面希望给出更多的建议，争取赶上 mac 的体验！喜欢的佬友欢迎点个 star 以及 pr</p>
+<p>https://github.com/Kuddev/pebrel</p>
+<p>赶在跨年前发出来，不知道赶不赶得上，祝各位佬元旦快乐~</p>
+<p>（楼内补充：作者说内存很低、和 wt 可能还要少一些，特色就是低内存高颜值，rust+gpui；支持三端 win+linux+mac，主题完全自定义。）</p>]]></content:encoded></item>
+<item><title>Clash Moon：MyGo 做的 Mihomo 原生桌面客户端</title><link>https://github.com/StinkyPeach/clash-moon</link><guid isPermaLink="true">https://github.com/StinkyPeach/clash-moon</guid><pubDate>Fri, 01 Jan 2027 08:30:00 +0800</pubDate><description>12 月 19 日建仓、已 347 star 的新客户端：MyGo 原生 UI + Mihomo 内核，系统代理/TUN、订阅导入、连接诊断、流量监控、悬浮测速和托盘都齐了，Windows/Linux 完整、macOS 预览，包内自带内核——你日常用的自制 mihomo 壳子之外，MyGo 生态里又长出一个同类，正好对照看 MyGo 做这类工具的成色。</description><content:encoded><![CDATA[<p><em>12 月 19 日建仓、已 347 star 的新客户端：MyGo 原生 UI + Mihomo 内核，系统代理/TUN、订阅导入、连接诊断、流量监控、悬浮测速和托盘都齐了，Windows/Linux 完整、macOS 预览，包内自带内核——你日常用的自制 mihomo 壳子之外，MyGo 生态里又长出一个同类，正好对照看 MyGo 做这类工具的成色。</em></p><hr/><h2>Clash Moon</h2>
+<p>A native desktop proxy client powered by <strong>Mihomo</strong> — A modern desktop GUI for Mihomo, powered by MyGo.</p>
+<h3>Features</h3>
+<ul>
+<li><strong>Routing</strong> — Use the system proxy or a TUN interface in Rule, Global, or Direct mode.</li>
+<li><strong>Profiles</strong> — Import subscriptions by URL, drag and drop local YAML files, and refresh subscriptions in bulk.</li>
+<li><strong>Configuration</strong> — Edit YAML in the app and override DNS and domain sniffing settings independently.</li>
+<li><strong>Proxy groups</strong> — Test latency in parallel, filter proxies by region, and sort by response time.</li>
+<li><strong>Connection diagnostics</strong> — Filter by process or domain, inspect matched rules and proxy chains, and follow live logs.</li>
+<li><strong>Traffic monitoring</strong> — Track current speeds, traffic history, transfer totals, and your exit IP address.</li>
+<li><strong>Floating speed meter</strong> — Monitor upload and download speeds in a movable desktop widget.</li>
+<li><strong>System tray</strong> — Switch profiles, proxies, and routing modes while Clash Moon runs in the background.</li>
+<li><strong>Interface languages</strong> — Choose English, Simplified Chinese, or Traditional Chinese, or follow the system language.</li>
+</ul>
+<h3>Platform support</h3>
+<ul>
+<li><strong>Windows</strong> — Complete, x64 / ARM64, Installer (.exe) / Portable (.zip)</li>
+<li><strong>Linux</strong> — Complete, x64 / ARM64, .deb / .rpm / .tar.gz</li>
+<li><strong>macOS</strong> — Preview, x64 / ARM64, .dmg, macOS 13.0 or later</li>
+</ul>
+<h3>Download and installation</h3>
+<p>Download the release for your CPU. All packages include Mihomo. Windows, Linux and macOS builds support signed in-app updates. DEB and RPM installations request system authorization through Polkit before installing the verified package.</p>
+<p>Stable builds receive newer stable releases only. Alpha, beta and RC builds also receive newer prereleases. Once you install a stable release, updates follow the stable channel.</p>
+<h3>Acknowledgments</h3>
+<ul>
+<li>Mihomo — The proxy core that handles network protocols, rule-based routing, and DNS resolution.</li>
+<li>MyGo — The native Go desktop framework that powers the interface, windows, and system tray.</li>
+</ul>
+<p>Clash Moon is licensed under the GNU GPL v3.0. Repository created 2026-12-19, 347 stars at time of checking.</p>]]></content:encoded></item>
+<item><title>Dark magic with Matrix：让 AI agent 住在 Matrix 里</title><link>https://www.nijho.lt/post/dark-magic-with-matrix/</link><guid isPermaLink="true">https://www.nijho.lt/post/dark-magic-with-matrix/</guid><pubDate>Fri, 01 Jan 2027 08:30:00 +0800</pubDate><description>MindRoom 作者的长文：agent 像普通用户一样登录 Matrix，白嫖加密、联邦和桥接，一台手机指挥两台电脑干活、通话看屏幕、甚至把 HTTP 塞进加密 to-device 消息里绕过直连；代价写得很实——工具输出只给 Matrix 2000 字符预览、流式要靠改消息或 fork 服务端、桥接能看明文——Rally 云端模式「客户端只是壳、状态全在云端」之外，这是另一条把状态交给现成协议的路线，审批卡和定时存 room state 两处尤其值得看。</description><content:encoded><![CDATA[<p><em>MindRoom 作者的长文：agent 像普通用户一样登录 Matrix，白嫖加密、联邦和桥接，一台手机指挥两台电脑干活、通话看屏幕、甚至把 HTTP 塞进加密 to-device 消息里绕过直连；代价写得很实——工具输出只给 Matrix 2000 字符预览、流式要靠改消息或 fork 服务端、桥接能看明文——Rally 云端模式「客户端只是壳、状态全在云端」之外，这是另一条把状态交给现成协议的路线，审批卡和定时存 room state 两处尤其值得看。</em></p><hr/><p><strong>TL;DR</strong> Matrix gives me encryption, federation, and bridges to other chat apps for free. When the protocol gets in the way, I work around it, and this post shows how.</p>
+<p>Matrix is a chat protocol. I’ve been doing things with it that feel like they should be illegal. I can fully remotely control a desktop over Matrix. I can call my AI agents, turn on my camera or share my screen, and they see it live. I even do HTTP over Matrix.</p>
+<p>Its creators meant it to carry any kind of data, not just chat, and they designed it so well that all of this works. Here I ask one agent from my phone to book a trip, and it works on two of my computers at once.</p>
+<p><em>Every feature in this post is real, and these are recordings of the real MindRoom Chat and Element apps. For the demos, I scripted the conversations, mocked up everything around the apps, and sped up the long waits.</em></p>
+<p>MindRoom is my open-source system for AI agents that live in Matrix.</p>
+<h2>What Matrix is</h2>
+<p>Matrix is an open standard for chat. It’s federated the same way email is. Anyone can run a server, called a homeserver, and people on different servers can still talk to each other. You pick the app you like, and Element is the one most people use. Chats can be end-to-end encrypted.</p>
+<p>It also has a few different ways to move data around, and the tricks below use all of them.</p>
+<ul>
+<li>Timeline events are the messages you see, and they stay in the room’s history.</li>
+<li>State events hold the room’s current settings, such as its name.</li>
+<li>Ephemeral events are short-lived updates that don’t get saved in the history.</li>
+<li>To-device messages go straight from one device to another, outside any room.</li>
+</ul>
+<h2>The parts of MindRoom</h2>
+<p>The homeserver is the Matrix server that passes messages around. MindRoom Chat is our own app, though Element works too. It runs on iOS, Android, Apple Watch, macOS, Linux, and in the browser.</p>
+<p>The backend is a Python program that runs the agents, and they log in like any other user. The agents stick around and remember things between conversations. By default, each thread is its own context window, so a new thread is a natural place to start fresh.</p>
+<p><img src="https://www.nijho.lt/post/dark-magic-with-matrix/parts.svg" alt="Diagram with the Matrix homeserver in the middle"></p>
+<p>Everything connects to the homeserver. MindRoom Chat can also talk to the backend directly, when it can reach it. Your homeserver can be public or private. The backend doesn’t need to be reachable from the internet at all. If you do expose it, put authentication in front of it.</p>
+<h2>Two rules</h2>
+<p>I try to stick to two rules when I build on top of this. First, MindRoom works with any Matrix client and server, and our own apps only add extras. Second, as much as possible lives in Matrix, especially the conversation. Keeping both takes some tricks.</p>
+<h2>Controlling a computer</h2>
+<p>If you’ve used a computer use plugin in ChatGPT, it’s like that, but on steroids. One agent can control several of my computers at the same time. In the browser, agents work with the page’s own buttons and fields through an extension. In Mac apps, they use the accessibility information that screen readers also rely on. Clicking on a spot in a screenshot is only the fallback.</p>
+<p>To-device messages usually carry things like encryption keys. MindRoom also uses them to send each click and command to my computer. Commands and replies are encrypted, and screenshots travel as encrypted files. The computer only connects out to the homeserver, so it needs no open port.</p>
+<p>By default, an agent gets only the apps and folders I picked, and shell commands need my approval. I can also give it full access. On a Mac, most of it happens in the background, and agents can use several browser tabs at once.</p>
+<h2>Calling an agent</h2>
+<p>I can be chatting with an agent about something, start a call from that thread, and keep going out loud. The agent starts with the recent messages, and the transcript normally lands back in the thread afterwards. In a private call, I can turn on my camera or share my screen and ask about what it sees.</p>
+<p>Matrix only sets up the call, while audio and video go over WebRTC through LiveKit, just like in Element Call. Live viewing uses OpenAI’s GPT-Live model, so the video goes to OpenAI after I approve it. Screen sharing works in our Mac, iPhone, and iPad apps, and the camera also works in the browser.</p>
+<h2>Why we do HTTP over Matrix</h2>
+<p>I can be out for a walk, talk to my phone, and watch my words turn into text in MindRoom Chat. The computer doing that work sits at home, where my phone can’t even reach it directly.</p>
+<p>Not everything belongs in Matrix, and dictation is a good example. At home, the app sends my voice straight to the backend over HTTP. Sending it through the homeserver would only add round trips and make it feel slower. That breaks down when I leave the house without a VPN, because the app can’t reach the backend anymore. My homeserver is still reachable though.</p>
+<p>So the app falls back to HTTP over Matrix. It wraps each request in an encrypted to-device message, and the response comes back the same way. Large requests and responses go as encrypted files, up to 8 MiB. It’s a bit slower that way, but dictation and much else keep working. Anything that needs a WebSocket still needs a direct connection.</p>
+<p>The same kind of message also works as a private RPC. That lets the app ask an agent a question and get an answer back, without posting anything in the room. You can use any model you’ve set up, cloud or local, and switch in the middle of a conversation.</p>
+<h2>Streaming text without saving every step</h2>
+<p>Matrix uses ephemeral events for things like who’s online, who’s typing, and what you’ve read. Nobody needs those saved in a database forever. A half-written reply is the same kind of thing. Matrix has no built-in streaming. I first faked it by editing the same message over and over, and every edit is saved forever.</p>
+<p>Compatibility with the rest of the Matrix ecosystem matters a lot to me. So that still works on any homeserver, including Synapse. Our fork of Tuwunel, a Matrix server written in Rust, unlocks the fast version. In MindRoom Chat, replies then stream about ten times a second as ephemeral events. The message itself only gets edited every five seconds and once at the end. Element and other apps see those edits and end up with the same final message.</p>
+<p>Sub-agents and long commands can run in the background. MindRoom Chat lists them in a drop-open bar just above the message box, where I can stop them.</p>
+<h2>Apps and approvals in the chat</h2>
+<p>An agent can send a small web app right into the conversation. It might be a chart, a form, or a picker, and it runs in a sandbox. When I submit it, I see exactly what will be sent first.</p>
+<p>Before a sensitive tool runs, the agent posts an approval card. In MindRoom Chat, it’s a proper card where I approve or deny. In other Matrix apps, it’s a plain message that I approve with ✅ or deny by replying.</p>
+<h2>What lives in Matrix</h2>
+<p>I want the whole conversation to live in Matrix. I also want MindRoom Chat to show the important things with nothing but the homeserver. So schedules go into room state, and so do thread tags like resolved. Thread titles are ordinary messages in the thread. Because schedules live in the room, they survive restarts, and MindRoom only acts on ones it wrote.</p>
+<p>If my MindRoom install gets deleted, the conversation is still on the homeserver, and my own devices can still read it. It isn’t a full backup. Memory, files, and encryption keys live with MindRoom.</p>
+<p>Tool output is where I draw the line. I burn through billions of tokens a day, and on a busy day my agents’ tool calls add up to more than a gigabyte. I don’t want all of that on the homeserver. So Matrix gets a preview of up to 2,000 characters per result, and MindRoom keeps the longer version. Very large outputs go to temporary files that get cleaned up later.</p>
+<h2>Other chat apps come for free</h2>
+<p>Popular personal agents like OpenClaw and Hermes Agent support many chat apps. They need their own integration for each one. MindRoom only has to speak Matrix. Matrix bridges already connect WhatsApp, Telegram, Signal, Slack, Discord, SMS, and even iMessage if you have a Mac. They’re a well-used ecosystem that I don’t have to maintain. So my agents can join chats on those apps too.</p>
+<p>The bridge also sees those messages in plain text, so run one you trust.</p>
+<h2>Fighting the protocol</h2>
+<p>Sometimes Matrix fights back. An event can be at most 64 KiB, and AI answers don’t always fit. An edit carries the text twice, so a streamed reply gets less than half of that. When a reply gets too big, MindRoom attaches the full content as a file and posts a preview. MindRoom Chat shows the whole thing inline, so it reads like any other message.</p>
+<p>This fight is well worth it. I get federation, bridges, and several well-supported servers and apps. What matters most for trust is the layer I didn’t have to invent, because I inherit its security and years of protocol design for free.</p>
+<p>I write a lot of code with AI, but in an encrypted room, my prompts and the agent’s answers travel within a well-audited and well-respected security boundary. I’d rather bend Matrix a bit than build all of that myself.</p>]]></content:encoded></item>
 <item><title>Ladybird 现已支持 Windows 平台</title><link>https://linux.do/t/topic/3457824</link><guid isPermaLink="true">https://linux.do/t/topic/3457824</guid><pubDate>Thu, 31 Dec 2026 08:30:00 +0800</pubDate><description>你前两天刚 star 的 Ladybird 出了 Windows alpha（2026.53.0 起，x64）：原生版、同一引擎、Direct3D 绘制、GPU 解码视频、沙盒跑网页内容，还接了拼写检查和媒体控制；官方明说这是三平台里最年轻的、alpha 不保证安全，正好可以在 Windows 上亲手摸摸独立引擎的成色，和 Mugi 走 WebView2 的路线对照着看。</description><content:encoded><![CDATA[<p><em>你前两天刚 star 的 Ladybird 出了 Windows alpha（2026.53.0 起，x64）：原生版、同一引擎、Direct3D 绘制、GPU 解码视频、沙盒跑网页内容，还接了拼写检查和媒体控制；官方明说这是三平台里最年轻的、alpha 不保证安全，正好可以在 Windows 上亲手摸摸独立引擎的成色，和 Mugi 走 WebView2 的路线对照着看。</em></p><hr/><p>Ladybird 官方宣布 alpha 版现已登陆 Windows，与 macOS、Linux 版并列，从版本 2026.53.0 开始可下载。官方原本打算晚些再做 Windows，但要求的人太多，于是提前排上优先事项。</p>
 <h2>Windows 版的特点</h2>
 <ul>
