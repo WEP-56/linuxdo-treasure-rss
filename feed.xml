@@ -4,7 +4,85 @@
 <link>https://github.com/WEP-56/linuxdo-treasure-rss</link>
 <description>Hikari 每日整理：AI 与开发相关的 Linux.do 宝藏帖，每帖一条。</description>
 <language>zh-CN</language>
-<lastBuildDate>Fri, 01 Jan 2027 08:32:50 +0800</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 08:31:56 +0800</lastBuildDate>
+<item><title>我是如何使用“三傻”干活的</title><link>https://linux.do/t/topic/3466968</link><guid isPermaLink="true">https://linux.do/t/topic/3466968</guid><pubDate>Sat, 02 Jan 2027 08:30:00 +0800</pubDate><description>今早刚发的三模型协同实录：ChatGPT 与 Gemini 先商量定方案、ChatGPT 动手写代码、Gemini 做审核、Claude 最后提交发布部署，项目文档提前约定好分工，三家流量统一走双线路 VPS 主备加固定 ISP 出口——和你 GPT 后端、Gemini 出主意、Claude 均衡的分工判断正好对照，看别人把协同写进项目文档而不是靠临场派活。</description><content:encoded><![CDATA[<p><em>今早刚发的三模型协同实录：ChatGPT 与 Gemini 先商量定方案、ChatGPT 动手写代码、Gemini 做审核、Claude 最后提交发布部署，项目文档提前约定好分工，三家流量统一走双线路 VPS 主备加固定 ISP 出口——和你 GPT 后端、Gemini 出主意、Claude 均衡的分工判断正好对照，看别人把协同写进项目文档而不是靠临场派活。</em></p><hr/><p>ChatGPT是2024年5月开启的订阅，通过iOS的app store，Apple pay无法直接用，所以就购买Apple gift card充值，用到现在。可惜的是ChatGPT一直没有年付的优惠。</p>
+<p>Google Bard 之前都是免费使用，2024年2月，更名为 Gemini开始收费后，为就在海鲜市场购买了Gemini Advanced，中间断断续续，使用很少。2026年6月海鲜市场买了jio的pro，用了3个多月掉车。后来海鲜市场又买了一次充值（大概里是pixel pro），半个月就掉车了。那时总觉得Gemini能力不够强，argon出来后，觉得Gemini还好，就用pixel自带的Google pay订阅了一年的pro $199.99，直接是用自己的信用卡付费（Apple pay被拒的信用卡Google pay可以用）。</p>
+<p>Claude上车最晚，之前都说他家老封号，加上自己也没有多少需求，就用Apple SE3的iOS app选择Apple ID隐私账号登录，免费的账号随便刷，也没在意过网络环境，用了大概40天，我这个账号被封了。再后来大家都说Claude能力强，就考虑弄一个用。我用2013年的iCloud老邮箱，giffgaff手机号重新注册了账号，先免费账号蹬了45天，然后在iOS app store上选择订阅pro $20/month，确认付费之前弹出验证，使用护照刷脸通过。目前付费过后20天。</p>
+<p>关于网络环境，我当前使用双线路 VPS 主备 + 固定 ISP 出口。所有的ChatGPT、Gemini、Claude流量统一出口，IP固定。</p>
+<p>关于项目协同，项目文档提前约定好，三傻协同。一般我是让ChatGPT和Gemini先商量确定方案，ChatGPT动手写代码，Gemini做审核，最后让Claude提交发布部署到生产环境。</p>]]></content:encoded></item>
+<item><title>cursor devin甚至海外wb的gemini比反重力好用好多...</title><link>https://linux.do/t/topic/3466907</link><guid isPermaLink="true">https://linux.do/t/topic/3466907</guid><pubDate>Sat, 02 Jan 2027 08:30:00 +0800</pubDate><description>昨晚的帖子问得很准：同是 neon/carbon，反重力里一个 feat 要改两三次、长程任务不行，别处的 Gemini 一次对话解决好几个 feat，到底是模型被量化还是 harness 的锅——你吐槽反重力 harness 不像大厂产物不是孤例，楼里怎么归因值得看。</description><content:encoded><![CDATA[<p><em>昨晚的帖子问得很准：同是 neon/carbon，反重力里一个 feat 要改两三次、长程任务不行，别处的 Gemini 一次对话解决好几个 feat，到底是模型被量化还是 harness 的锅——你吐槽反重力 harness 不像大厂产物不是孤例，楼里怎么归因值得看。</em></p><hr/><p>反重力的gemini是不是严重量化了啊，感觉智商这一块问题好像比较大</p>
+<p>长程任务也不太行</p>
+<p>这是怎么回事呢，是模型问题还是harness导致的？</p>
+<p>在反重力做的东西基本上要改2-3次/feat</p>
+<p>在其他地方的gemini简直是vibe大神，有时候一次对话就解决好几个feat</p>
+<p>这是肿么回事呢awa 大家有类似感觉吗</p>
+<p>模型；neon/carbon</p>]]></content:encoded></item>
+<item><title>Should auld lld be forgot?：coding agent 重写 lld，输出逐字节一致还快一倍多</title><link>https://maskray.me/blog/should-auld-lld-be-forgot</link><guid isPermaLink="true">https://maskray.me/blog/should-auld-lld-be-forgot</guid><pubDate>Sat, 02 Jan 2027 08:30:00 +0800</pubDate><description>lld 维护者 MaskRay 指挥 coding agent 重写 lld/ELF 成 auld：clang 链接 119ms→50ms、代码量没膨胀，靠的是把 lld 当 oracle——约 7000 次链接逐字节比对、任何差异都挡下，外加速度和代码量各自立规矩；他直说没有 oracle 的新功能仍需设计讨论和认真 review，「代码变便宜了，判断没有」这句对 Onemore 和 Rally 的 Gate 设计都是现成论据，Linux.do 昨天下午也有人转了这篇。</description><content:encoded><![CDATA[<p><em>lld 维护者 MaskRay 指挥 coding agent 重写 lld/ELF 成 auld：clang 链接 119ms→50ms、代码量没膨胀，靠的是把 lld 当 oracle——约 7000 次链接逐字节比对、任何差异都挡下，外加速度和代码量各自立规矩；他直说没有 oracle 的新功能仍需设计讨论和认真 review，「代码变便宜了，判断没有」这句对 Onemore 和 Rally 的 Gate 设计都是现成论据，Linux.do 昨天下午也有人转了这篇。</em></p><hr/><p><em>MaskRay（lld/ELF 维护者）2026-12-31 的长文，Linux.do 话题 3466356 亦有转载。以下为正文要点整理，完整原文见链接。</em></p>
+<h2>结论先行</h2>
+<p>auld 是他指挥 coding agent 重写的 ELF 链接器：接受 lld 的命令行，输出与 lld 逐字节相同；8 线程链接 clang release 版，lld 119ms、auld 50ms。代码约 36K 行（同范围 lld 约 33K 行，另有 8.2K 行替代 LLVM 库），没有膨胀。他自 2018 年起维护 lld/ELF，很多优化想法早就知道、只是没精力实现，agent 让他逐个验证哪些真的有效。他把这称为负责任的 AI 用法：他懂被重写的代码，且每个输出都能和 lld 比对。</p>
+<h2>逐字节一致为什么重要</h2>
+<p>「几乎兼容」的链接器很容易慢慢错下去：section 顺序不同、symbol binding 不同，很难判断要不要紧。要求字节完全相同就一锤定音：任何差异在证明无害之前都是 bug，benchmark 也没法靠少写东西作弊，连 .comment 里都签着 lld 的名字。参照物是 2026-12-23 的 lld 提交；auld 通过 1809 个 lld/test/ELF 测试，测试套件还带 wrapper，每次链接同时跑两个链接器，比对退出状态、诊断输出和产物文件。支持 x86、AArch64、ARM、RISC-V、PowerPC（含 32 位和大端变体）与 LTO 插件；缺 lld 的其他 target 和少数选项，未实现的功能直接报错、绝不静默写错。</p>
+<h2>时间花在哪</h2>
+<ul>
+<li><strong>符号解析</strong>：worker 线程并行把全局名 intern 进无锁哈希表，主线程再按 lld 顺序串行套用规则——语义仍是串行的，但大部分 cache miss 不是。lld 本身 12 月也采纳了这招，Chromium 链接从 1767ms 降到 958ms（两步合计）。</li>
+<li><strong>重定位读两遍、不存储</strong>：lld 把每条重定位变成 32 字节结构体存进 vector（约三百万条、近 100MB 分配）；auld 扫描时只在 symbol 上设标志，写出时重读原始记录。代价是两遍必须独立得出相同决定，他就踩过这个坑。</li>
+<li><strong>InputSection 只有 64 字节</strong>（lld 23 版 152 字节、现在 96 字节）；本地 symbol 不建对象，重定位按文件加索引引用。</li>
+<li><strong>一种 ELF 布局</strong>：非 ELF64LE 输入在加载时转换成 ELF64LE 副本，其余代码无感知，省掉四份模板实例化；lld 12 月也朝这个方向走了。</li>
+<li><strong>输出与退出</strong>：有条件地复用旧输出文件、把内存释放交给 helper 进程延迟处理，都有严格守卫和 --no-fork 开关。</li>
+</ul>
+<p>Benchmark（i7-14700K、tmpfs、8 线程）：clang 119→50ms、Godot debug 650→326ms、Chromium x86-64 1028→441ms、Chromium AArch64 2202→710ms，峰值内存也更低；单线程 clang 361→256ms，说明主要是少干活、不是只靠并行。</p>
+<h2>yauld 与 lld 的 2026</h2>
+<p>第二个链接器 yauld 放弃 lld 的结构（symbol 变成 32 位索引加平行数组、section 32 字节记录、标记与扫描合并成一遍），release 链接上更快，但功能更少、测试只过 1307 个；auld 拿到了 yauld 相对 lld 所省时间的 91%–97%，且想法能拆成普通 patch 回流 lld。文章还盘点了 lld 2026 年的并行化与少干活改进，以及 Mach-O、COFF 端口之间互相借想法。</p>
+<h2>它是怎么写出来的</h2>
+<p>起点是一份书面设计（64 字节的 symbol/section、重定位读两遍、哪些 pass 并行、哪些必须串行保持 lld 顺序），不是一句「写个快链接器」。agent 按区域逐块移植（链接脚本、thunk、某个 target），范围、数据结构和取舍由他定。lld 是 oracle：任何改动落地前，两个链接器要跑约 5000 次测试套件链接加 2000 次为边角情况写的小链接，任何差异都挡下；多出来的小链接抓到了 lld 自家测试没覆盖的 bug，sanitizer 构建跑同一批。字节一致管不了速度和代码质量，所以另立规矩：热路径改动必须有前后测量（不少看似合理的想法没过关）、关闭的功能不得拖慢默认链接、未实现即报错、功能完成后再单独做一遍只减代码的清理。</p>
+<h2>没有 oracle 的时候</h2>
+<p>他直说 auld 是 agent 的简单情形：正确答案已存在、脚本能验、指挥的人正是原作者。lld 的新功能没有 oracle，仍需设计讨论和认真 review。他还让 agent 写过 C/C++ 编译器 lamvil，编译 sqlite3.c 比 clang 快五倍多，但大部分代码无人 review、没有字节可比——他信任 auld 的输出，不会发布 lamvil。误编译可能几个月后在别人产品里爆出来，只有懂代码的人能判断 patch 会不会埋雷。代码变便宜了，判断没有；reviewer 像《沙丘》里的香料一样只能慢慢长。他也不提议把 auld 整体导入 lld 替换之，认为在当下舆论气候里对 lld 其他贡献者不尊重，想法只能一个个经 review 的 patch 回流。</p>]]></content:encoded></item>
+<item><title>Bleed：浏览器里的设计工具，人和 agent 同一块画布</title><link>https://github.com/anomalyco/bleed</link><guid isPermaLink="true">https://github.com/anomalyco/bleed</guid><pubDate>Sat, 02 Jan 2027 08:30:00 +0800</pubDate><description>12 月 29 日建仓、已 2091 star 的新设计工具：布局、修图、实时 shader 和代码同处一块画布，免费无账号、文件留本地，核心编辑器压缩后 5MB；agent 经 MCP 加入同一文件，权限分读/评论/编辑且限时，整轮改动可一键撤销，还有 157 条只约束 agent、不约束人的设计规则——WEPdesign 那套审美约束如果要喂给 agent，这是个把规则做成检查器的活样本。</description><content:encoded><![CDATA[<p><em>12 月 29 日建仓、已 2091 star 的新设计工具：布局、修图、实时 shader 和代码同处一块画布，免费无账号、文件留本地，核心编辑器压缩后 5MB；agent 经 MCP 加入同一文件，权限分读/评论/编辑且限时，整轮改动可一键撤销，还有 157 条只约束 agent、不约束人的设计规则——WEPdesign 那套审美约束如果要喂给 agent，这是个把规则做成检查器的活样本。</em></p><hr/><p><em>anomalyco/bleed，2026-12-29 建仓，MIT。以下为 README 要点整理，完整原文见链接。</em></p>
+<h2>是什么</h2>
+<p>Bleed 是跑在浏览器里的设计工具：布局、修图、实时 shader 和代码共用一块画布，人和 agent 可以在同一个文件上工作。免费、无账号，文件留在自己电脑上（浏览器存储、文件夹或 .bleed 文件）。主体用 Blood 语言写（约占仓库 88%、约 285k 行），编译到 WebAssembly 跑 web、原生二进制跑桌面；桌面 alpha 有 macOS（Apple silicon）、Windows x64、Linux x64，附带 bleed 命令行。核心编辑器 Brotli 压缩后 5.00 MiB，可选 worker 按需加载。</p>
+<h2>一块画布，四种工作方式</h2>
+<ul>
+<li><strong>Design</strong>：Auto layout 与 CSS Grid、组件、变量模式、钢笔/弯曲/刀具、实时布尔、渐变网格、图像描摹、带 Morph 的原型。</li>
+<li><strong>Photo</strong>：选区、蒙版、画笔、修复、液化、52 种非破坏性调整与滤镜、3D LUT、GPU 上跑的背景移除。</li>
+<li><strong>Shaders</strong>：14 个内置 GPU 填充，可给任意形状用；自己的 WGSL 参数自动变成滑杆。</li>
+<li><strong>Code</strong>：复制 CSS、HTML、Tailwind、React、SwiftUI、Blood 或 W3C DTCG tokens；也能把 HTML/CSS/Tailwind 转回可编辑图层。</li>
+</ul>
+<p>能打开 .bleed、.fig、.psd、.pdf、.ai、.eps、.dxf、.svg、HTML 和图片；导出 .bleed、分层 PSD、SVG、PDF、EPS、DXF、PNG、JPG、WebP 等。字体目录 4,437 个家族，可按感觉搜，也支持已安装字体和 .woff2。渲染用 WebGPU，WebGL2 兜底。</p>
+<h2>和 agent 一起工作</h2>
+<p>给任意 MCP 客户端加一次 bleed 的 HTTP MCP 地址，然后在编辑器里选 Agents → Connect agent，把 bdp_ 开头的连接码给 agent，它调用 project_connect 加入你打开的文件；没文件时 project_create 返回新文件链接。</p>
+<ul>
+<li>权限由你定：读、评论或编辑，时长 15 分钟到 24 小时，默认 4 小时。</li>
+<li>它看得见自己做了什么：渲染图可给每个图层编号，带 ID 和包围盒。</li>
+<li>可收回：整个 agent 回合一键撤销。</li>
+<li>工具齐全：105 个文档工具、7 个项目工具、540 个 RPC 命令；157 条设计规则检查 agent 的工作，且从不约束人。</li>
+</ul>
+<p>不想开浏览器时用命令行 bleed mcp，agent skill 在仓库 skills/bleed-design/SKILL.md。命令行还能无窗口新建、编辑、渲染、分享文件，渲染在装了 Chrome 时用 WebGPU 和真实字体，否则 CPU 渲染。</p>
+<h2>文件与隐私</h2>
+<p>无账号、无中央数据库、无 cookie、无客户端遥测；托管服务器只留聚合的每日浏览/下载/回访计数。分享方式：快照链接（整个小文件放在 URL 的 #s= 片段里，浏览器不会发给服务器）、一次性 drop（加密副本只存内存，打开即删或 30 分钟过期）、实时房间（端到端加密、最多 64 人，小房间 WebRTC 直连）、同网直连（比对 6 位码）、文件或文件夹（可 diff、可提交的纯文本）。drop 和房间的钥匙在链接里，拿到链接的人能打开，中继看不到钥匙。本地 bleed mcp 的连接码钥匙留在本机、请求端到端加密；把码给托管 MCP 则由服务器在内存里代加密，它能看到路过的内容。离线时 service worker 让编辑器和内置字体可重载。</p>
+<h2>自托管与构建</h2>
+<p>Docker 一条命令可跑，仓库带只读、非特权配置的 docker-compose.yml 公开部署样例。源码构建脚本面向 Apple silicon Mac，Linux 走 Docker；源码构建不含 43MB 抠图模型，背景移除用小模型仍可工作。外部 PR 关闭，问题走 GitHub issue。</p>]]></content:encoded></item>
+<item><title>Motty：Go 原生 SSH 客户端，终端、SFTP、远程桌面、AI 与 MCP 一个窗口</title><link>https://github.com/t8y2/motty</link><guid isPermaLink="true">https://github.com/t8y2/motty</guid><pubDate>Sat, 02 Jan 2027 08:30:00 +0800</pubDate><description>元旦上了 GitHub trending、6903 star 的 Go 桌面 SSH 客户端（Viva 原生 UI、无 webview）：终端、SFTP、端口转发、VNC/RDP、AI 助手同窗，密码进 AES-256-GCM 保险库，MCP 默认关、只听回环带令牌，外部 agent 只能看到显式开放的主机，后台任务用 start/poll/stop 按偏移读输出——Shelly 只留本地 stdio MCP 的取舍之外，这是另一个把 SSH 暴露给 agent 的完整答案，权限分级那部分尤其可对照。</description><content:encoded><![CDATA[<p><em>元旦上了 GitHub trending、6903 star 的 Go 桌面 SSH 客户端（Viva 原生 UI、无 webview）：终端、SFTP、端口转发、VNC/RDP、AI 助手同窗，密码进 AES-256-GCM 保险库，MCP 默认关、只听回环带令牌，外部 agent 只能看到显式开放的主机，后台任务用 start/poll/stop 按偏移读输出——Shelly 只留本地 stdio MCP 的取舍之外，这是另一个把 SSH 暴露给 agent 的完整答案，权限分级那部分尤其可对照。</em></p><hr/><p><em>t8y2/motty，Apache-2.0，元旦上 GitHub trending。以下为 README 要点整理，完整原文见链接。</em></p>
+<h2>是什么</h2>
+<p>Motty 是桌面 SSH 客户端：终端、SFTP 面板、端口转发、远程桌面和 AI 助手共用一个原生窗口（Go + Viva，无 webview），一个会话不用再开第二个 app 传文件、不用浏览器标签看屏幕。另有 Docker 浏览器版，适合 NAS、无头服务器或不想装桌面 app 的机器。macOS、Windows、Linux 都有包，Windows 便携版数据放在 exe 旁边的 motty-data 里。</p>
+<h2>为什么用它</h2>
+<ul>
+<li>主机有分组、标签、颜色和图标，可从 OpenSSH config、PuTTY、MobaXterm 等十几种格式导入；密码进 AES-256-GCM 保险库，钥匙在系统密钥库。</li>
+<li>分屏看会话的同时，旁边读主机的 CPU、内存、磁盘和网络。</li>
+<li>VNC 与 RDP 都能借道 SSH 主机，服务器只听回环也能连。</li>
+<li>本地、远程、SOCKS5、HTTP CONNECT、远程 SOCKS5 转发规则默认绑回环、保存下来、说了才启动，隧道随所属 SSH 标签关闭。</li>
+<li>键盘优先：标签、分屏、SFTP、转发、助手都是命令面板里的命令，鼠标可选。</li>
+<li>网络会动时用 Mosh 承载终端，Wi-Fi、热点、VPN 切换不断会话，慢链路先本地回显。</li>
+<li>对限制诚实：文档列明 VNC/RDP 实现不做什么，release notes 写明哪些平台在真机测过。无 analytics，桌面版默认只查更新，可关。</li>
+</ul>
+<h2>终端与主机</h2>
+<p>真 PTY、256 色与真彩色、备用屏、5000 行回滚、宽字符与组合字符、鼠标报告、输入法、窗口缩放跟随 pty；同步更新让全屏重绘原子化，kitty 键盘协议报按下/释放。标签可重排、横竖分屏、跨窗口移动、恢复时不断连；垂直标签可折叠成图标轨、按连接目标分组。工具栏图标可拖到各边停靠。保留历史可搜索，Kitty/iTerm2/SIXEL 图片可渲染，200 多套配色、关键字高亮、行内命令建议，输出触发器可发文本、通知、高亮、设标题或跑本地命令。</p>
+<p>主机密钥先对自己的 known_hosts 验证再发凭据。认证覆盖 agent 钥匙、身份文件、OpenSSH 用户证书、PuTTY .ppk、密码和多轮 keyboard-interactive（密码加一次性码显示成一个多字段对话框）；硬件安全钥匙经 OpenSSH agent 认证，PIN 提示在窗口内。TOTP/HOTP 种子可存保险库自动填。OpenSSH config 导入保留每主机的保活、IdentitiesOnly 和身份文件；受限身份只用匹配的 agent 钥匙，不拿无关钥匙耗服务器的认证预算。</p>
+<h2>文件、转发与远程桌面</h2>
+<p>SFTP 多选、递归传、本地与服务器间复制粘贴、有界传输队列、断点续传、取消/重试、改名、权限、书签；替换文件先暂存部分副本、校验续传前缀、完整同步后原子改名，失败时旧文件完好。原生编辑器打开 1MiB 以内 UTF-8 文件，暂存前后哈希校验、保留权限；无 SFTP 的服务器用内置 SCP 兜底。只读文件可开 sudo 开关切到特权 SFTP，密码只在连接期间持有、不保存，绝不提升终端本身。文件面板可跟随 SSH 终端目录，也可把目录交给 VS Code 或 Zed（经 jump host 的主机拒绝，因为编辑器自己的 ssh 不会走那条路）。</p>
+<p>转发默认只听回环、持久保存、显式启动；jump 路由每跳独立验证认证；全局出站 SOCKS5/HTTP 代理或 ProxyCommand 可承载初始连接。VNC 支持 RFB 3.3/3.7/3.8 与多种编码、桌面缩放、剪贴板；RDP 用 TLS 加 NLA 优先，服务器证书显式信任后钉住，可粘贴文件到远程。</p>
+<h2>助手与 MCP</h2>
+<p>Ask 模式用可见终端作上下文答问题；Agent 模式还能在终端里跑命令，带风险分级和审批门。Ask 里需要工具时助手可申请切 Agent，批准后重试且记住选择。终端文本到模型前先脱敏（钥匙文件、赋值、URL 内嵌凭据、常见 token 格式），provider 钥匙留在保险库；长对话只发预算内的最新轮次。原生桌面 Agent 查公开信息时可联网搜索或读 HTTPS 页面，第一次调用先批查询/URL，同一请求内后续免批，下个请求重新问；该工具浏览器版没有，也不暴露给外部 MCP。</p>
+<p>可选 MCP 服务器把同一套工具暴露给外部 agent：默认关、只听回环、Bearer 令牌保护，分 observe 与 ask 两种模式；motty mcp-serve 是无窗口版，agent 经 stdio 启动，只作用于你显式开放给 agent 的主机，无端口无令牌。两者都有后台任务：terminal_start 返回 job id，terminal_poll 按偏移读输出，terminal_stop 结束命令，长命令不占住对话。list_hosts 只列显式开放的主机、不连接，返回稳定 ID、名称、地址和分组；未授权主机在两种 MCP 里都不出现。窗口版 HTTP MCP 还能改已授权主机的标签/登录、新开终端、启停转发、控制本地代理，写操作跟随访问级别（Observe 拒绝、Ask 要桌面批准、Allow All 直接执行），正常 SSH 认证照旧。</p>]]></content:encoded></item>
 <item><title>[开源推广] MCP Prism v0.3.0：24 大 AI 客户端 MCP 四语法互转、8 官方安全模板快建与体检工作台</title><link>https://linux.do/t/topic/3462591</link><guid isPermaLink="true">https://linux.do/t/topic/3462591</guid><pubDate>Fri, 01 Jan 2027 08:30:00 +0800</pubDate><description>把 Claude、Codex、Antigravity 等 24 个客户端的 MCP 配置在 JSON/JSONC/TOML/YAML 间纯本地互转，还带体检和 8 个官方 MCP 模板快建、自动给 Windows 的 npx 套 cmd /c，Web 版 connect-src &#x27;none&#x27; 不上传配置——ADE 收拢一堆 agent CLI、Rally 往 worker 注入 MCP 时，配置格式这层脏活正好有个现成样本可抄。</description><content:encoded><![CDATA[<p><em>把 Claude、Codex、Antigravity 等 24 个客户端的 MCP 配置在 JSON/JSONC/TOML/YAML 间纯本地互转，还带体检和 8 个官方 MCP 模板快建、自动给 Windows 的 npx 套 cmd /c，Web 版 connect-src &#x27;none&#x27; 不上传配置——ADE 收拢一堆 agent CLI、Rally 往 worker 注入 MCP 时，配置格式这层脏活正好有个现成样本可抄。</em></p><hr/><p>平时电脑上同时装了一堆 AI 客户端——Claude、Codex、Cursor、OpenCode、Zed、Antigravity，加上国内常用的 WorkBuddy、Qwen Code、Qoder / 通义灵码、文心快码、Trae、Cherry Studio，还有最近很火的 Hermes / OpenClaw、Goose、Kilo Code、LM Studio 这些。每家的 MCP 配置语法和字段都不太一样（JSON / JSONC / TOML / YAML 四种语法混着来，Windows 上 npx 还经常忘套 <code>cmd /c</code>），干脆升级做了个 <strong>24 端大满贯</strong> 的纯本地互转与体检工具。</p>
 <p>这次 v0.3.0 除了补齐 24 大主流客户端（含零依赖 YAML 解析/序列化）外，还顺手加了「模板快建」——手边暂时没现成配置的新手也可以直接勾选 Filesystem / GitHub / Playwright / Context7 / Fetch / Memory / SQLite / PostgreSQL 等 8 个常用官方 MCP，一键生成带环境变量占位符、自动适配 Windows <code>cmd /c</code> 且 100 分过检的配置直接拿去用。</p>
 <p><img src="https://cdn3.ldstatic.com/optimized/4X/c/0/0/c00d50284dfac9308da13722af80a48bce78df4f_2_564x500.jpeg" alt="mcp-prism-v03-intro"></p>
